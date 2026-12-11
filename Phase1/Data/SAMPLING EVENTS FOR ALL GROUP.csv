@@ -1,0 +1,162 @@
+eventID,Group,decimalLongitude,decimalLatitude,locationID (which hill),survey_type,methods
+NS-INS-MT-149,insect,55.70568,-5.28241,north,BES,Trap
+SS-INS-MT-149,insect,55.69854,-5.28404,south,BES,Trap
+NS-INS-SN-149-B1,insect,55.70612,-5.28222,north,BES,sweeps
+NS-INS-SN-149-B2,insect,55.7063,-5.28237,north,BES,sweeps
+NS-INS-SN-149-B3,insect,55.70622,-5.28193,north,BES,sweeps
+NS-INS-SN-149-B4,insect,55.70613,-5.28183,north,BES,sweeps
+NS-INS-SN-149-B5,insect,55.70605,-5.2817,north,BES,sweeps
+NS-INS-SN-149-B6,insect,55.70595,-5.2816,north,BES,sweeps
+NS-INS-SN-149-B7,insect,55.70578,-5.2814,north,BES,sweeps
+NS-INS-SN-149-B8,insect,55.70557,-5.28135,north,BES,sweeps
+NS-INS-SN-149-B9,insect,55.70555,-5.28135,north,BES,sweeps
+NS-INS-SN-149-B10,insect,55.7053,-5.28127,north,BES,sweeps
+NS-INS-SN-149-B11,insect,55.70507,-5.28083,north,BES,sweeps
+NS-INS-SN-149-B12,insect,55.70487,-5.2805,north,BES,sweeps
+NS-INS-SN-149-B13,insect,55.70457,-5.27973,north,BES,sweeps
+NS-INS-SN-149-B14,insect,55.7043,-5.2793,north,BES,sweeps
+NS-INS-SN-149-B15,insect,55.70422,-5.2803,north,BES,sweeps
+SS-INS-SN-159-B1,insect,55.69945,-5.28457,south,BES,sweeps
+SS-INS-SN-159-B2,insect,55.69928,-5.28462,south,BES,sweeps
+SS-INS-SN-159-B3,insect,55.699,-5.2848,south,BES,sweeps
+SS-INS-SN-159-B4,insect,55.69875,-5.28508,south,BES,sweeps
+SS-INS-SN-159-B5,insect,55.69787,-5.28485,south,BES,sweeps
+SS-INS-SN-159-B6,insect,55.69782,-5.28447,south,BES,sweeps
+SS-INS-SN-159-B7,insect,55.69735,-5.28465,south,BES,sweeps
+SS-INS-SN-159-B8,insect,55.6973,-5.285,south,BES,sweeps
+SS-INS-SN-159-B9,insect,55.69752,-5.28442,south,BES,sweeps
+SS-INS-SN-159-B10,insect,55.6971,-5.28585,south,BES,sweeps
+SS-INS-SN-159-B11,insect,55.69708,-5.2859,south,BES,sweeps
+SS-INS-SN-159-B12,insect,55.69705,-5.28605,south,BES,sweeps
+SS-INS-SN-159-B13,insect,55.69732,-5.28465,south,BES,sweeps
+SS-INS-SN-159-B14,insect,55.69717,-5.28628,south,BES,sweeps
+NS-INS-SN-149-AG1,insect,55.706033,-5.278633,north,BES,sweeps
+NS-INS-SN-149-AG2,insect,55.706,-5.27835,north,BES,sweeps
+NS-INS-SN-149-AG3,insect,55.7059,-10.556034,north,BES,sweeps
+NS-INS-SN-149-AG4,insect,55.705833,-10.555434,north,BES,sweeps
+NS-INS-SN-149-AG5,insect,55.7057,-5.277533,north,BES,sweeps
+NS-INS-SN-149-AG6,insect,55.705567,-5.2772,north,BES,sweeps
+NS-INS-SN-149-AG7,insect,55.705433,-5.27715,north,BES,sweeps
+NS-INS-SN-149-AG8,insect,55.705383,-5.277283,north,BES,sweeps
+NS-INS-SN-149-AG9,insect,55.705217,-5.27705,north,BES,sweeps
+NS-INS-SN-149-AG10,insect,55.705083,-5.276767,north,BES,sweeps
+SS-INS-SN-159-AG1,insect,55.697517,-5.284417,south,BES,sweeps
+SS-INS-SN-159-AG2,insect,55.69725,-5.284567,south,BES,sweeps
+SS-INS-SN-159-AG3,insect,55.697483,-5.2861,south,BES,sweeps
+SS-INS-SN-159-AG4,insect,55.698,-5.286483,south,BES,sweeps
+SS-INS-SN-159-AG5,insect,55.698183,-5.286567,south,BES,sweeps
+SS-INS-SN-159-AG6,insect,55.698233,-5.286817,south,BES,sweeps
+SS-INS-SN-159-AG7,insect,55.69835,-5.28705,south,BES,sweeps
+SS-INS-SN-159-AG8,insect,55.69845,-5.2871,south,BES,sweeps
+SS-INS-SN-159-AG9,insect,55.698583,-5.287383,south,BES,sweeps
+SS-INS-SN-159-S1,insect,55.699,-5.285,south,BES,sweeps
+SS-INS-SN-159-S2,insect,55.698617,-5.285033,south,BES,sweeps
+SS-INS-SN-159-S3,insect,55.698183,-5.2849,south,BES,sweeps
+SS-INS-SN-159-S4,insect,55.69725,-5.284517,south,BES,sweeps
+SS-INS-SN-159-S5,insect,55.697217,-5.28495,south,BES,sweeps
+SS-INS-SN-159-S6,insect,55.69735,-5.2858,south,BES,sweeps
+NS-INS-SN-149-W1,insect,55.70541,-5.28198,north,BES,sweeps
+NS-INS-SN-149-W2,insect,55.70581,-5.28265,north,BES,sweeps
+NS-INS-SN-149-W3,insect,55.70579,-5.2826,north,BES,sweeps
+SS-INS-SN-159-W1,insect,55.69948,-5.284802,south,BES,sweeps
+SS-INS-SN-159-W2,insect,55.699237,-5.285376,south,BES,sweeps
+SS-INS-SN-159-W3,insect,55.699129,-5.285567,south,BES,sweeps
+SS-INS-SN-159-W4,insect,55.69789,-5.288103,south,BES,sweeps
+SS-INS-SN-159-W5,insect,55.697944,-5.287864,south,BES,sweeps
+SS-INS-SN-159-W6,insect,55.697863,-5.287911,south,BES,sweeps
+SS-INS-SN-159-W7,insect,55.696057,-5.286811,south,BES,sweeps
+SS-INS-SN-159-W8,insect,55.696165,-5.286907,south,BES,sweeps
+SS-INS-SN-159-W9,insect,55.697485,-5.284371,south,BES,sweeps
+SS-INS-SN-159-W10,insect,55.697728,-5.283845,south,BES,sweeps
+NS-BBS-PC-149-1,bird/bats,-5.282317,55.706,north,BES,Point and count
+NS-BBS-PC-149-2,bird/bats,-5.281067,55.706317,north,BES,Point and count
+SS-BBS-PC-159-1,bird/bats,-5.271367,55.696483,south,BES,Point and count
+SS-BBS-PC-159-2,bird/bats,-5.284417,55.698933,south,BES,Point and count
+SS-BBS-PC-159-3,bird/bats,-5.285033,55.698733,south,BES,Point and count
+NS-BBS-PC-159-4,bird/bats,-5.269783,55.701533,north,BES,Point and count
+NS-BBS-PC-159-5,bird/bats,-5.282317,55.706,north,BES,Point and count
+NS-BBS-PC-159-6,bird/bats,-5.281067,55.706317,north,BES,Point and count
+NS-BBS-PC-159-7,bird/bats,-5.269783,55.701533,north,BES,Point and count
+SS-BBS-PC-159-8,bird/bats,-5.271367,55.696483,south,BES,Point and count
+SS-BBS-PC-159-9,bird/bats,-5.284417,55.698933,south,BES,Point and count
+SS-BBS-PC-159-10,bird/bats,-5.285033,55.698733,south,BES,Point and count
+NS-BBS-AUBA-E139-1,bird/bats,-5.282317,55.705867,north,BES,Audiomoth
+NS-BBS-AUBA-M149-1,bird/bats,-5.281067,55.706383,north,BES,Audiomoth
+NS-BBS-AUBA-M149-2,bird/bats,-5.279017,55.703333,north,BES,Audiomoth
+NS-BBS-AUBA-E149-1,bird/bats,-5.281067,55.706383,north,BES,Audiomoth
+NS-BBS-AUBA-E149-2,bird/bats,-5.279017,55.703333,north,BES,Audiomoth
+NS-BBS-AUBA-M159-1,bird/bats,-5.281067,55.706383,north,BES,Audiomoth
+NS-BBS-AUBA-M159-2,bird/bats,-5.279017,55.703333,north,BES,Audiomoth
+NS-BBS-AUBA-E159-1,bird/bats,-5.282933,55.706,north,BES,Audiomoth
+NS-BBS-AUBA-E159-3,bird/bats,-5.2683,55.701667,north,BES,Audiomoth
+NS-BBS-AUBA-M169-1,bird/bats,-5.282933,55.706,north,BES,Audiomoth
+NS-BBS-AUBA-M169-2,bird/bats,-5.2683,55.701667,north,BES,Audiomoth
+NS-BBS-AUBI-E139-1,bird/bats,-5.282317,55.705867,north,BES,Audiomoth
+NS-BBS-AUBI-M149-1,bird/bats,-5.282317,55.705867,north,BES,Audiomoth
+NS-BBS-AUBI-A149-1,bird/bats,-5.282317,55.705867,north,BES,Audiomoth
+NS-BBS-AUBI-E149-1,bird/bats,-5.281067,55.706383,north,BES,Audiomoth
+NS-BBS-AUBI-E149-2,bird/bats,-5.279017,55.703333,north,BES,Audiomoth
+NS-BBS-AUBI-M159-1,bird/bats,-5.281067,55.706383,north,BES,Audiomoth
+NS-BBS-AUBI-M159-2,bird/bats,-5.279017,55.703333,north,BES,Audiomoth
+NS-BBS-AUBI-A159-1,bird/bats,-5.282933,55.706,north,BES,Audiomoth
+NS-BBS-AUBI-A159-2,bird/bats,-5.279017,55.703333,north,BES,Audiomoth
+NS-BBS-AUBI-E159-1,bird/bats,-5.282933,55.706,north,BES,Audiomoth
+NS-BBS-AUBI-E159-2,bird/bats,-5.2683,55.701667,north,BES,Audiomoth
+NS-BBS-AUBI-M169-1,bird/bats,-5.282933,55.706,north,BES,Audiomoth
+NS-BBS-AUBI-M169-2,bird/bats,-5.2683,55.701667,north,BES,Audiomoth
+SS-BBS-AUBA-M149-1,bird/bats,-5.287717,55.6974,south,BES,Audiomoth
+SS-BBS-AUBA-M149-2,bird/bats,-5.285417,55.697917,south,BES,Audiomoth
+SS-BBS-AUBA-E139-3,bird/bats,-5.284467,55.699617,south,BES,Audiomoth
+SS-BBS-AUBA-M149-3,bird/bats,-5.284467,55.699617,south,BES,Audiomoth
+SS-BBS-AUBA-E149-1,bird/bats,-5.287717,55.6974,south,BES,Audiomoth
+SS-BBS-AUBA-E149-2,bird/bats,-5.287717,55.6974,south,BES,Audiomoth
+SS-BBS-AUBA-M159-2,bird/bats,-5.283267,55.700133,south,BES,Audiomoth
+SS-BBS-AUBA-E159-1,bird/bats,-5.287717,55.6974,south,BES,Audiomoth
+SS-BBS-AUBA-E159-2,bird/bats,-5.283267,55.700133,south,BES,Audiomoth
+SS-BBS-AUBA-M169-1,bird/bats,-5.283267,55.700133,south,BES,Audiomoth
+SS-BBS-AUBI-E139-1,bird/bats,-5.282317,55.6977,south,BES,Audimoth
+SS-BBS-AUBI-E139-2,bird/bats,-5.2839,55.699917,south,BES,Audimoth
+SS-BBS-AUBI-E139-3,bird/bats,-5.284467,55.699617,south,BES,Audimoth
+SS-BBS-AUBI-M149-1,bird/bats,-5.282317,55.6977,south,BES,Audimoth
+SS-BBS-AUBI-M149-2,bird/bats,-5.2839,55.699917,south,BES,Audimoth
+SS-BBS-AUBI-M149-3,bird/bats,-5.282317,55.6977,south,BES,Audimoth
+SS-BBS-AUBI-A149-1,bird/bats,-5.284467,55.699617,south,BES,Audimoth
+SS-BBS-AUBI-A149-2,bird/bats,-5.282317,55.6977,south,BES,Audimoth
+SS-BBS-AUBI-A149-3,bird/bats,-5.284467,55.699617,south,BES,Audimoth
+SS-BBS-AUBI-E149-1,bird/bats,-5.284467,55.699617,south,BES,Audimoth
+SS-BBS-AUBI-E149-2,bird/bats,-5.285417,55.697917,south,BES,Audimoth
+SS-BBS-AUBI-M159-1,bird/bats,-5.287717,55.6974,south,BES,Audimoth
+SS-BBS-AUBI-M159-2,bird/bats,-5.285417,55.697917,south,BES,Audimoth
+SS-BBS-AUBI-A159-1,bird/bats,-5.287717,55.6974,south,BES,Audimoth
+SS-BBS-AUBI-A159-2,bird/bats,-5.285417,55.697917,south,BES,Audimoth
+SS-BBS-AUBI-E159-1,bird/bats,-5.273467,55.697133,south,BES,Audimoth
+SS-BBS-AUBI-E159-2,bird/bats,-5.283267,55.700133,south,BES,Audimoth
+SS-BBS-AUBI-M169-1,bird/bats,-5.273467,55.697133,south,BES,Audimoth
+SS-BBS-AUBI-M169-2,bird/bats,-5.283267,55.700133,south,BES,Audimoth
+SS-INV-PD-139-1,bog,55.69698° N,5.28178° W,south,BES,6 x 10 pond dips
+SS-INV-PD-139-2,bog,55.69672° N,5.28257° W,south,BES,6 x 10 pond dips
+SS-INV-PD-139-3,bog,55.69638° N,5.28257° W,south,BES,6 x 10 pond dips
+SS-INV-PD-149-1,bog,55.69710° N,5.28124° W,south,BES,6 x 10 pond dips
+SS-INV-PD-149-2,bog,55.69741° N,5.28186° W,south,BES,6 x 10 pond dips
+SS-INV-PD-149-3,bog,55.69696° N,5.28194° W,south,BES,6 x 10 pond dips
+SS-INV-PD-149-4,bog,55.69558° N,5.27824° W,south,BES,6 x 10 pond dips
+SS-INV-PD-149-5,bog,55.69570° N,5.28012° W,south,BES,6 x 10 pond dips
+SS-INV-PD-149-6,bog,55.69560° N,5.27880° W,south,BES,6 x 10 pond dips
+SS-INV-KS-149-1,bog,55.69597° N,5.27955° W,south,BES,6 x 10 kick samples
+NS-INV-KS-159-1,bog,55.70232° N,5.26595° W,north,BES,6 x 10 kick samples
+SS-BOG-BP-149-1,bog,55.69710° N,5.28124° W,south,phase 1,Vantage-Point Vegetation Survey + DAFOR Scale
+SS-BOG-BP-149-2,bog,55.69741° N,5.28186° W,south,phase 1,Vantage-Point Vegetation Survey + DAFOR Scale
+SS-BOG-BP-149-3,bog,55.69696° N,5.28194° W,south,phase 1,Vantage-Point Vegetation Survey + DAFOR Scale
+SS-BOG-BP-149-4,bog,55.69597° N,5.27955° W,south,phase 1,Vantage-Point Vegetation Survey + DAFOR Scale
+SS-BOG-BP-149-5,bog,55.69558° N,5.27824° W,south,phase 1,Vantage-Point Vegetation Survey + DAFOR Scale
+SS-BOG-BP-149-6,bog,55.69570° N,5.28012° W,south,phase 1,Vantage-Point Vegetation Survey + DAFOR Scale
+SS-BOG-BP-149-7,bog,55.69560° N,5.27880° W,south,phase 1,Vantage-Point Vegetation Survey + DAFOR Scale
+NS-Mam-CT-139-1,mammals,55.701111,-5.283056,north,BES,CameraTrap
+NS-Mam-CT-149-1,mammals,55.701111,-5.283056,north,BES,CameraTrap
+NS-Mam-CT-159-1,mammals,55.701111,-5.283056,north,BES,CameraTrap
+NS-Mam-CT-169-1,mammals,55.701111,-5.283056,north,BES,CameraTrap
+NS-Mam-CT-139-2,mammals,55.70352,-5.27959,north,BES,CameraTrap
+NS-Mam-CT-149-2,mammals,55.70352,-5.27959,north,BES,CameraTrap
+SS-Mam-CT-149-3,mammals,55.706667,5.2765,south,BES,CameraTrap
+SS-Mam-CT-159-3,mammals,55.706667,5.2765,south,BES,CameraTrap
+SS-Mam-CT-169-3,mammals,55.706667,5.2765,south,BES,CameraTrap
